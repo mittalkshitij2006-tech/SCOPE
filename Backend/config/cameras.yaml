@@ -7,29 +7,38 @@ cameras:
     name: "Main Gate"
     building: "Main"
     floor: 0
-    gps_lat: 28.6139
-    gps_lng: 77.2090
+    gps_lat: 30.9716
+    gps_lng: 76.4732
+    # source: "rtsp://user:pass@<camera-ip>/stream"   # or 0 for a webcam, or "path/to/video.mp4"
+    # NOTE: if no source is set, load_cameras_from_config() silently falls back
+    # to webcam 0 — every camera needs a real RTSP / file / webcam source.
 
   cam2:
     name: "Corridor"
     building: "Main"
     floor: 1
-    gps_lat: 28.6140
-    gps_lng: 77.2091
+    gps_lat: 30.9717
+    gps_lng: 76.4733
+    # source: "rtsp://user:pass@<camera-ip>/stream"
 
   cam3:
     name: "Hostel A Entrance"
     building: "Hostel A"
     floor: 0
-    gps_lat: 28.6141
-    gps_lng: 77.2092
+    gps_lat: 30.9715
+    gps_lng: 76.4731
+    # source: "rtsp://user:pass@<camera-ip>/stream"
 
   cam4:
     name: "Library"
     building: "Library"
     floor: 0
-    gps_lat: 28.6142
-    gps_lng: 77.2095
+    gps_lat: 30.9718
+    gps_lng: 76.4734
+    # source: "rtsp://user:pass@<camera-ip>/stream"
+
+# GPS coordinates are approximate campus-level positions for IIT Ropar
+# (30.97 N, 76.47 E), not surveyed camera positions.
 
 # Transit times in seconds (min, max)
 # If not specified, defaults from config.yaml are used

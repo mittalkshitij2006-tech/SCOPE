@@ -34,6 +34,7 @@ except Exception:
 from core.detector import PersonDetector
 from core.reid_encoder import ReIDEncoder
 from core.tracker import SingleCameraTracker
+from core.orchestrator import resolve_device
 
 
 def _normalize_embedding(emb):
@@ -237,7 +238,7 @@ def main():
     privacy_cfg = cfg.get("privacy", {})
     zones_cfg = cfg.get("zones", {})
     visual_cfg = cfg.get("visual", {})
-    device = sys_cfg.get("device", "cuda")
+    device = resolve_device(sys_cfg.get("device", "auto"))
 
     print("=" * 60)
     print("  MULTI-CAMERA TRACKING — Phase 1 Live Demo")

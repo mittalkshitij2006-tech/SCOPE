@@ -3,7 +3,7 @@
 # ──────────────────────────────────────────────────────────
 
 system:
-  device: "cuda"                  # "cuda" or "cpu"
+  device: "auto"                  # "auto" (cuda if available else cpu), "cuda" or "cpu"
   num_cameras: 4
 
 # ── Detection (YOLOv11m) ──────────────────────────────────

@@ -7,6 +7,10 @@ The project focuses on transforming traditional CCTV systems from passive record
 
 Inspired by a real theft incident in Chenab Hostel at IIT Ropar, the system was developed to address a major limitation of existing surveillance infrastructure: the absence of intelligent correlation and continuous tracking across multiple cameras.
 
+> **Status note:** This repository is under active development. Cross-camera
+> re-identification, the live dashboard, and benchmark evaluation are work in
+> progress — performance numbers will be added only once measured on real video.
+
 ---
 
 # Features
@@ -193,7 +197,7 @@ O(max(T, D)^3)
 ## Clone Repository
 
 ```bash
-git clone https://github.com/248Vansh/SCOPE.git
+git clone https://github.com/mittalkshitij2006-tech/SCOPE.git
 cd SCOPE
 ```
 
