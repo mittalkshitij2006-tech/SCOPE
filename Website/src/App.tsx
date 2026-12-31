@@ -11,7 +11,6 @@ import './App.css';
 const Pipeline = lazy(() => import('./sections/Pipeline'));
 const LiveDemo = lazy(() => import('./sections/LiveDemo'));
 const Architecture = lazy(() => import('./sections/Architecture'));
-const Results = lazy(() => import('./sections/Results'));
 const TechStack = lazy(() => import('./sections/TechStack'));
 const CTA = lazy(() => import('./sections/CTA'));
 
@@ -55,11 +54,6 @@ function App() {
         <ErrorBoundary>
           <Suspense fallback={<SectionLoader />}>
             <Architecture />
-          </Suspense>
-        </ErrorBoundary>
-        <ErrorBoundary>
-          <Suspense fallback={<SectionLoader />}>
-            <Results />
           </Suspense>
         </ErrorBoundary>
         <ErrorBoundary>

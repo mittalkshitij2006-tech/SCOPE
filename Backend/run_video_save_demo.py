@@ -32,6 +32,7 @@ from core.detector import PersonDetector
 from core.reid_encoder import ReIDEncoder
 from core.tracker import SingleCameraTracker
 from core.behavior_risk import RiskAnalyzer
+from core.orchestrator import resolve_device
 
 
 def _normalize_embedding(emb):
@@ -155,7 +156,7 @@ def main():
     trk_cfg = cfg.get("tracker", {})
     sys_cfg = cfg.get("system", {})
     risk_cfg = cfg.get("risk", {})
-    device = sys_cfg.get("device", "cuda")
+    device = resolve_device(sys_cfg.get("device", "auto"))
 
     print("=" * 60)
     print("  VIDEO SAVE DEMO")

@@ -1,5 +1,5 @@
-import { useEffect, useState, useRef, useCallback } from 'react';
-import { Play, Pause, RotateCcw, Eye, EyeOff, User, Activity } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Play, Pause, RotateCcw, User, Activity } from 'lucide-react';
 import { Slider } from '@/components/ui/slider';
 import TrackingMap from '../components/Map';
 import { useScrollReveal } from '@/hooks/use-scroll-reveal';

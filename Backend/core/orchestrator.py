@@ -41,6 +41,19 @@ from core.stream_manager import StreamManager, CameraConfig
 from core.global_matcher import GlobalMatcher
 
 
+def resolve_device(requested: Optional[str]) -> str:
+    """Resolve a device request to a concrete torch device.
+
+    "auto" (or None) -> "cuda" if a GPU is available, else "cpu".
+    Explicit "cuda"/"cpu" values pass through unchanged. Centralised here
+    because "auto" must never reach model.to() / TorchReID verbatim.
+    """
+    if requested and requested != "auto":
+        return requested
+    import torch
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+
 class Orchestrator:
     """
     Main multi-camera tracking orchestrator.
@@ -1062,7 +1075,7 @@ def main():
     runtime_cfg = system_cfg.get("runtime", {}) if isinstance(system_cfg, dict) else {}
     sys_cfg = system_cfg.get("system", {}) if isinstance(system_cfg, dict) else {}
 
-    device = args.device or sys_cfg.get("device", "cuda")
+    device = resolve_device(args.device or sys_cfg.get("device", "auto"))
     yolo_path = detector_cfg.get("model_path", "models/yolo11m.pt")
     osnet_path = reid_cfg.get("model_path", "models/osnet_x1_0_msmt17.pth")
 

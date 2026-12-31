@@ -1,0 +1,12 @@
+# SCOPE backend dependencies — verified from imports in Backend/**/*.py
+# Versions intentionally unpinned: pin after a verified clean install.
+torch
+opencv-python
+numpy
+ultralytics
+torchreid
+scipy
+PyYAML
+# Optional — only used by run_demo.py / run_video_save_demo.py (guarded imports):
+# pywhatkit      # WhatsApp alerts in run_demo.py
+# mediapipe      # pose skeleton in the demo scripts

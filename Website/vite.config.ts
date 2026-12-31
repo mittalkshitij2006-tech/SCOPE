@@ -4,7 +4,7 @@ import { defineConfig } from "vite"
 
 // https://vite.dev/config/
 export default defineConfig(async ({ mode }) => {
-  const plugins = [react()];
+  const plugins = [...react()];
 
   // Only load kimi inspect plugin in development
   if (mode === 'development') {

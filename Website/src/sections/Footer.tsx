@@ -7,7 +7,6 @@ const footerLinks = {
     { label: 'Features', href: '#features' },
     { label: 'Demo', href: '#demo' },
     { label: 'Architecture', href: '#architecture' },
-    { label: 'Results', href: '#results' },
   ],
   resources: [
     { label: 'Documentation', href: '#features' },
@@ -17,7 +16,6 @@ const footerLinks = {
   ],
   company: [
     { label: 'About', href: '#about' },
-    { label: 'Results', href: '#results' },
     { label: 'Demo', href: '#demo' },
   ],
   legal: [
